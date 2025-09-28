@@ -23,14 +23,7 @@ O objetivo final do sistema é combinar entretenimento e aprendizado, oferecendo
 
 ## 3. Possíveis Tecnologias Utilizadas
 - **Front-end:** React  
-- **Back-end:** 
-Python 3.13 
-FastAPI 
-SQLAlchemy
-PostgreSQL
-Passlib (bcrypt)
-Pydantic
-Uvicorn
+- **Back-end:** Python 3.13, FastAPI, SQLAlchemy, PostgreSQL, Passlib (bcrypt), Pydantic, Uvicorn
 
 ## 4.Como Rodar o Backend
 
