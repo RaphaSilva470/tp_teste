@@ -23,5 +23,26 @@ O objetivo final do sistema é combinar entretenimento e aprendizado, oferecendo
 
 ## 3. Possíveis Tecnologias Utilizadas
 - **Front-end:** React  
-- **Back-end:** Node.js  
-- **Banco de Dados:** PostgreSQL  
+- **Back-end:** 
+Python 3.13 
+FastAPI 
+SQLAlchemy
+PostgreSQL
+Passlib (bcrypt)
+Pydantic
+Uvicorn
+
+## 4.Como Rodar o Backend
+
+### 4.1. Configurar o ambiente
+Clone o repositório e entre na pasta do backend:
+
+```bash
+cd quiz_backend
+python -m venv .venv
+source .venv/bin/activate   # Mac/Linux
+.venv\Scripts\activate      # Windows
+pip install fastapi uvicorn sqlalchemy psycopg2-binary passlib[bcrypt] pydantic
+python populate_db.py
+uvicorn app.main:app --reload
+
